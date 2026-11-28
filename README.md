@@ -135,7 +135,7 @@ The frontend will be available at `http://localhost:5173`. The `vite.config.ts` 
 
 ## [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Source+Code+Pro&weight=500&size=25&color=F796A0&vCenter=true&repeat=false&width=435&lines=Deployment+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-This project is configured for public deployment on cloud services like AWS. A complete, step-by-step guide for deploying the application using Docker and Cloudflare Tunnel is available in the `deployment` directory.
+This project is configured for public deployment using Docker Compose and a Cloudflare Tunnel, either on a cloud VM (I originally deployed it to AWS EC2) or on a self-hosted server (it currently runs on a home server!). A complete step-by-step guide for both options is available in the `deployment` directory.
 
 For detailed instructions, please see the **[Deployment Guide](./deployment/README.md)**.
 
